@@ -1,5 +1,5 @@
 
-# Hi there, I'm Larissa! 👋🏻
+# Hi there!
 
 I'm a Software Engineering student at PUCRS, passionate about technology and full-stack development.
 
@@ -21,6 +21,7 @@ I enjoy building applications, exploring new technologies and continuously impro
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Database
 
